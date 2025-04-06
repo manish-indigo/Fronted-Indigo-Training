@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Indigo-Trainings: Courses</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;" name="keywords">
+    <meta content="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;" name="description">
+
+    <!-- Favicon -->
+    <link href="img/cat8.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow sticky-top p-0">
+        <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+            <!-- <p class="m-0 fw-bold" style="font-size: 25px;">Indigo-Trainings & <br><span
+                style="color: purple;">IT Consultancy Services</span></p> -->
+                <img src="img/logo.jpg" alt="" height="65px">
+        </a>
+        <button type="button" style="background-color: rgb(171, 74, 171);" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+            style="border: none;">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+                <a href="index.html" class="nav-item nav-link active">Home</a>
+                <!-- <a href="about.html" class="nav-item nav-link">About</a> -->
+                <!-- <a href="courses.html" class="nav-item nav-link">Training</a> -->
+
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Training</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="Electronics.html" class="dropdown-item">Electronics/Communication Engineering </a>
+                        <a href="IT.html" class="dropdown-item">IT & Computer Science Engineering</a>
+                        <a href="Robotics.html" class="dropdown-item">Robotics/Mechatronics/AI/Machine Learning</a>
+                        <a href="Industrial.html" class="dropdown-item">Industrial Automation/Process Control Engineering</a>
+                        <a href="Electrical.html" class="dropdown-item">Electrical/Power Electronics Engineering</a>
+                        <a href="Mechnical.html" class="dropdown-item">Mechanical & Automobile Engineering</a>
+                        <a href="Non-Convesational.html" class="dropdown-item">Non-Conventional Energy Resources Engineering</a>
+                        <a href="Aerospace.html" class="dropdown-item">Aerospace & Aeronautics Engineering </a>
+                        <a href="Marine.html" class="dropdown-item">Marine Engineering/Naval Architecture </a>
+                        <a href="Civil.html" class="dropdown-item">Civil Engineering/Architectural Design </a>
+                        <a href="Geology.html" class="dropdown-item">Geology/GeoTechnical Engineering </a>
+                        <a href="Textile.html" class="dropdown-item">Textile/Garment/Shoe Technology </a>
+                        <a href="BioMedical.html" class="dropdown-item">Biomedical Engineering/Biotechnology</a>
+                        <a href="Mathematics.html" class="dropdown-item">Mathematics/Statistics/Physics/Chemistry</a>
+                        <a href="Commerce.html" class="dropdown-item">Commerce/ERP/Management</a>
+                        <a href="Chemical.html" class="dropdown-item">Chemical & Polymer Technology</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Project Consultancy</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="Project_Consultancy.html" class="dropdown-item">Industrial Projects Consultation</a>
+                        <a href="Project_Consultancy.html" class="dropdown-item">
+                            Lab Development Consultation</a>
+                            <a href="Project_Consultancy.html" class="dropdown-item">Web Development Services</a>
+                            <a href="Project_Consultancy.html" class="dropdown-item">
+                                Mobile App Development Services</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Student Learning</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="Student_Learning.html" class="dropdown-item">Student Training</a>
+                        <a href="Student_Learning.html" class="dropdown-item">Student Project Guidance</a>
+                        <a href="Student_Learning.html" class="dropdown-item">Subject Coaching</a>
+                        <a href="Student_Learning.html" class="dropdown-item">Student Exam Preparation and Support</a>
+                        <a href="Student_Learning.html" class="dropdown-item">Home Tution</a>
+                    </div>
+                </div>
+                <a href="Placement_Services.html" class="nav-item nav-link">Job Placement Services</a>
+                <a href="Career.html" class="nav-item nav-link">Careers</a>
+              
+                <a href="contact.html" class="nav-item nav-link">Contact</a>
+                <!-- <a href="login.html" class="nav-item nav-link"><i class="fa fa-user"></i></a> -->
+                <a href="#" class="nav-item nav-link">
+
+                <div id="google_translate_element">
+                </div>
+
+
+                </a>
+            </div>
+        </div>
+    </nav>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-primary py-5 mb-5 page-header">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center">
+                    <h1 class="display-3 text-white animated slideInDown">Electronics/Communication Engineering</h1>
+                    <nav aria-label="breadcrumb">
+                        <!-- <ol class="breadcrumb justify-content-center">
+                            <li class="breadcrumb-item"><a class="text-white" href="index.html">Home</a></li>
+                            <li class="breadcrumb-item text-white active" aria-current="page">Electronics/Communication Engineering</li>
+                        </ol> -->
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header End -->
+
+
+ 
+
+    <div class="container-xxl py-5 category">
+        <div class="container">
+            <!-- <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                
+                <h1 class="mb-5">Below is the list of courses related to Aerospace</h1>
+            </div> -->
+            <div class="row g-2">
+                <div class="col-12">
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                          <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                
+                                <a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: white;"> Electronic Circuit/PCB Design-Analysis Tools</a>
+                               
+                            </button>
+                          </h2>
+                          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                <ul>
+                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Orcad </a></li>
+                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Pspice</a></li>
+                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Multisim</a></li>
+                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Ultiboard</a></li>
+                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Eagle</a></li>
+                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Proteus</a></li>
+                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Altium Designer</a></li>
+                                   
+                                </ul>
+                            </div>
+                            
+                          </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                        
+                                        <div class="row g-2">
+                                            <div class="col-12">
+                                                <div class="accordion" id="accordionExample">
+                                                    <div class="accordion-item">
+                                                        <h2 class="accordion-header">
+                                                        <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                                            
+                                                            <a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: white;"> Digital Signal Processing (DSP)</a>
+                                                    
+                                                        </button>
+                                                        </h2>
+                                                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                                        <div class="accordion-body">
+                                                            <ul>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">MATLAB Signal Processing Toolbox</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">MATLAB Filter Design Toolbox</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW</a></li>
+                                                                
+                                                            </ul>
+                                                        </div>
+                                                        
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row g-2">
+                                            <div class="col-12">
+                                                <div class="accordion" id="accordionExample">
+                                                    <div class="accordion-item">
+                                                        <h2 class="accordion-header">
+                                                        <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                                            
+                                                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: white;">Digital Image Processing (DIP) & Computer Vision</a>
+                                                            
+                                                        </button>
+                                                        </h2>
+                                                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                                            <div class="accordion-body">
+                                                                <ul>
+                                                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">MATLAB Image Processing Toolbox</a></li>
+                                                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">MATLAB Computer Vision Toolbox</a></li>
+                                                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">OpenCV</a></li>
+                                                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">SimpleCV</a></li>
+                                                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Keras</a></li>
+                                                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">CUDA</a></li>
+                                                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">OpenVINO</a></li>
+                                                                    
+                                                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">TensorFlow</a></li>
+                                                                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">PyTorch</a></li>
+                                                                </ul>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                    <div class="row g-2">
+                        <div class="col-12">
+                            <div class="accordion" id="accordionExample">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                        
+                                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: white;"> VLSI & EDA</a>
+                                       
+                                    </button>
+                                    </h2>
+                                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <ul>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">VHDL</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Verilog</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">SystemVerilog</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">ASIC Design</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Cadence Virtuoso </a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Cadence Innovus</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Xilinx Vivado</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Synopsys Custom Compiler</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Mentor Graphics HyperLynx</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Silvaco</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Glade</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Alliance</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Universal Verification Methodology (UVM)</a></li>
+                                        </ul>
+                                    </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                <div class="row g-2">
+                                    <div class="col-12">
+                                        <div class="accordion" id="accordionExample">
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header">
+                                                <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                                    
+                                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: white;">FPGA</a>
+                                                    
+                                                </button>
+                                                </h2>
+                                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                                    <div class="accordion-body">
+                                                        <ul>
+                                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Intel Quartus Prime</a></li>
+                                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Intel Agilex FPGA Embedded Software Stack</a></li>
+                                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Xilinx Spartan</a></li>
+                                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Synplify</a></li>
+                                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">ISE</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+        <div class="row g-2">
+            <div class="col-12">
+                <div class="accordion" id="accordionExample">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                            
+                            <a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: white;"> Antenna Design & Electromagnetic (EM) simulation</a>
+                           
+                        </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <ul>
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Ansys HFSS</a></li>
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">CST</a></li>
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">FEKO</a></li>
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">4nec2</a></li>
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">CSD Studio</a></li>
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">ADS</a></li>
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">SONNET Suite</a></li>
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">WiPL</a></li>
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">DPro</a></li>
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Multiphysics</a></li>
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">RECO (Reflector COnfiguration Software)</a></li>
+                                
+                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">MATLAB</a></li>
+                            </ul>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+                    <div class="row g-2">
+                        <div class="col-12">
+                            <div class="accordion" id="accordionExample">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                    
+                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: white;">  Communication Systems Design</a>
+                                  
+                                </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <ul>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">MATLAB Communication Systems Toolbox</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">KiCAD</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW Communication Systems Design Suite</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Wireless InSite</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Altium Designer</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                            
+
+                                <div class="row g-2">
+                                    <div class="col-12">
+                                        <div class="accordion" id="accordionExample">
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header">
+                                                    <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: white;"> Industrial Communication Protocols</a>
+
+                                                    </button>
+                                                </h2>
+                                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                                    <div class="accordion-body">
+                                                        <div style="display: flex; flex-wrap: wrap; justify-content: space-between;">
+                                                            <ul style="width: 100%; max-width: 48%;  padding-left: 30px; min-width: 250px;">
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">MQTT</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Ethernet/IP</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">EtherCAT</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Modbus TCP</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">PROFINET</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">PROFIBUS</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Interbus</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Fieldbus</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">CAN bus</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">DeviceNet</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">ControlNet</a></li>
+                                                            </ul>
+                                                            <ul style="width: 100%; max-width: 38%; padding-right: 30px; min-width: 250px;">
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">CANopen</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">CC-Link</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">BACnet</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">DNP3</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">CIP</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">OPC UA</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">HART</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Powerlink</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Sercos III</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Io-link</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LonWorks</a></li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+        
+                                
+                                
+                <div class="row g-2">
+                    <div class="col-12">
+                        <div class="accordion" id="accordionExample">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                    
+                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: white;"> Automotive ECUs (Electronic Control Units)</a>
+                                   
+                                </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <ul>
+                                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">AUTOSAR (AUTomotive Open System ARchitecture) Systems development with Simulink</a></li>
+                                        
+                                    </ul>
+                                </div>
+                                
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="row g-2">
+                    <div class="col-12">
+                        <div class="accordion" id="accordionExample">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                    
+                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: white;"> Virtual Instrumentation </a>
+                                   
+                                </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <ul>
+                                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW Core-1</a></li>
+                                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW Core-2</a></li>
+                                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW Core-3</a></li>
+                                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Data Acquisition with LabVIEW</a></li>
+                                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Machine Vision/Image Processing with LabVIEW</a></li>
+                                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">TestStand</a></li>
+                                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Veristand</a></li>
+                                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW Matlab Integration</a></li>
+                                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW Solidworks Integration</a></li>
+                                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">CLAD Training</a></li>
+                                        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">CLD Training</a></li>
+                                    </ul>
+                                </div>
+                                
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+            
+                <div class="row g-2">
+                    <div class="col-12">
+                        <div class="accordion" id="accordionExample">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                        
+                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: white;"> Embedded Systems & IOT</a>
+                                       
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div style="display: flex; flex-wrap: wrap; justify-content: space-between;">
+                                            <ul style="width: 100%; max-width: 48%;  padding-left: 30px; min-width: 250px;">
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Embedded C</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">RTOS /Embedded Linux</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">MicroPython</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Microchip/Atmel Microcontrollers</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Microchip Studio/Atmel Studio</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Atmel START</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Atmel ICE</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">ATmega MCUs</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">ATxmega MCUs</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">AVR MCUs</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">ATiny MCUs</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">SAM MCUs</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">IOT with ESP32</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">PCAN-USB</a></li>
+                                             
+                                            </ul>
+                                            <ul style="width: 100%; max-width: 38%; padding-right: 30px; min-width: 250px;">
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">PIC Microcontrollers</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">ARM Cortex Microcontrollers</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Arduino</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Texas Instruments Hardware </a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">8051/8052 Microcontroller</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">STM32 MCUs</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">ESP32 MCUs</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">ESP8266</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">NodeMCU</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">IOT with Raspberry Pi </a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">IOT with Arduino </a></li>
+                                              
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="row g-2">
+                    <div class="col-12">
+                        <div class="accordion" id="accordionExample">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                        
+                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color:  white;">Virtual Instrumentation </a>
+                                        
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body">
+                                        <div style="display: flex; flex-wrap: wrap; justify-content: space-between;">
+                                            <ul style="width: 100%; max-width: 48%;  padding-left: 30px; min-width: 250px;">
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW Core-1</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW Core-2</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW Core-3</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Data Acquisition with LabVIEW</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Machine Vision/Image Processing with LabVIEW</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">TestStand</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">Veristand</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW Matlab Integration</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW Solidworks Integration</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">LabVIEW Python Integration</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">CLAD Training</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScKU_HoDhWlmXidkMzXcvkZKDF6X_YbWoAxyVEMJsE7lZP8qA/viewform?usp=header" target="_blank" style="color: black;">CLD Training</a></li>
+                                                
+                                             
+                                            </ul>
+                                           
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+       
+                    
+                </div>
+        </div></div>
+                        
+
+                      </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+  <!-- Footer Start -->
+  <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <div class="row g-5">
+            <div class="col-lg-4 col-md-6">
+                <h4 class="text-white mb-3">Quick Links</h4>
+                <p><a class="text-light" href="about.html">About Us</a></p>
+                <p><a class="text-light" href="contact.html">Contact Us</a></p>
+              
+                <p><a class="text-light" href="https://docs.google.com/forms/d/e/1FAIpQLSen2Qg911DIpZJJrFpoKQUoHKI5ZfrsIWDwCbSjePpWGTxOqw/viewform?usp=header" target="_blank">Student Training </a></p>
+            </div>  
+            <div class="col-lg-4 col-md-6">
+                <h4 class="text-white mb-3">Contact</h4>
+                <!-- <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>201, (Second Floor), Tower-6, 
+                    Panchsheel Wellington, Crossings Republik,
+                    Ghaziabad-201016
+                    </p> -->
+                <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+919968487492</p>
+                <p class="mb-2"><i class="fa fa-envelope me-3"></i>indigo.trainings.services@gmail.com</p>
+                <div class="d-flex pt-2">
+                    <!-- <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a> -->
+                    <a class="btn btn-outline-light btn-social" href="https://www.linkedin.com/in/indigo-trainings-and-it-consultancy-services-475bb2213/"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <!-- <h4 class="text-white mb-3">Subscribe to our Newsletter</h4> -->
+                <p>Training is not just about filling gaps, it’s about creating possibilities</p>
+                <div class="position-relative mx-auto" style="max-width: 400px;">
+                    <img src="img/logo.jpg" alt="" height="65px">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="copyright">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a class="border-bottom" href="index.html">Indigo Trainings & IT Consultancy Services, All Rights Reserved.
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+<!-- Back to Top -->
+<a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+<!-- JavaScript Libraries -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lib/wow/wow.min.js"></script>
+<script src="lib/easing/easing.min.js"></script>
+<script src="lib/waypoints/waypoints.min.js"></script>
+<script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+<!-- Template Javascript -->
+<script src="js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.min.js"></script>
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<a href="https://api.whatsapp.com/send?phone=9968487492&text=Hello%2C%20I%20want%20to%20know%20more%20about%20trainings" class="whatsapp-float" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+</body>
+
+</html>

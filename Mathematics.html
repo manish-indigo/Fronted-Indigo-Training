@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Indigo-Trainings: Courses</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/cat8.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow sticky-top p-0">
+        <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+            <!-- <p class="m-0 fw-bold" style="font-size: 25px;">Indigo-Trainings & <br><span
+                style="color: purple;">IT Consultancy Services</span></p> -->
+                <img src="img/logo.jpg" alt="" height="65px">
+        </a>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+            style="border: none;">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+                <a href="index.html" class="nav-item nav-link active">Home</a>
+                <!-- <a href="about.html" class="nav-item nav-link">About</a> -->
+                <!-- <a href="courses.html" class="nav-item nav-link">Training</a> -->
+
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Training</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="Electronics.html" class="dropdown-item">Electronics/Communication Engineering </a>
+                        <a href="IT.html" class="dropdown-item">IT & Computer Science Engineering</a>
+                        <a href="Robotics.html" class="dropdown-item">Robotics/Mechatronics/AI/Machine Learning</a>
+                        <a href="Industrial.html" class="dropdown-item">Industrial Automation/Process Control Engineering</a>
+                        <a href="Electrical.html" class="dropdown-item">Electrical/Power Electronics Engineering</a>
+                        <a href="Mechnical.html" class="dropdown-item">Mechanical & Automobile Engineering</a>
+                        <a href="Non-Convesational.html" class="dropdown-item">Non-Conventional Energy Resources Engineering</a>
+                        <a href="Aerospace.html" class="dropdown-item">Aerospace & Aeronautics Engineering </a>
+                        <a href="Marine.html" class="dropdown-item">Marine Engineering/Naval Architecture </a>
+                        <a href="Civil.html" class="dropdown-item">Civil Engineering/Architectural Design </a>
+                        <a href="Geology.html" class="dropdown-item">Geology/GeoTechnical Engineering </a>
+                        <a href="Textile.html" class="dropdown-item">Textile/Garment/Shoe Technology </a>
+                        <a href="BioMedical.html" class="dropdown-item">Biomedical Engineering/Biotechnology</a>
+                        <a href="Mathematics.html" class="dropdown-item">Mathematics/Statistics/Physics/Chemistry</a>
+                        <a href="Commerce.html" class="dropdown-item">Commerce/ERP/Management</a>
+                        <a href="Chemical.html" class="dropdown-item">Chemical & Polymer Technology</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Project Consultancy</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="Project_Consultancy.html" class="dropdown-item">Industrial Projects Consultation</a>
+                        <a href="Project_Consultancy.html" class="dropdown-item">
+                            Lab Development Consultation</a>
+                            <a href="Project_Consultancy.html" class="dropdown-item">Web Development Services</a>
+                            <a href="Project_Consultancy.html" class="dropdown-item">
+                                Mobile App Development Services</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Student Learning</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="Student_Learning.html" class="dropdown-item">Student Training</a>
+                        <a href="Student_Learning.html" class="dropdown-item">Student Project Guidance</a>
+                        <a href="Student_Learning.html" class="dropdown-item">Subject Coaching</a>
+                        <a href="Student_Learning.html" class="dropdown-item">Student Exam Preparation and Support</a>
+                        <a href="Student_Learning.html" class="dropdown-item">Home Tution</a>
+                    </div>
+                </div>
+
+                <a href="Placement_Services.html" class="nav-item nav-link">Job Placement Services</a>
+                <a href="Career.html" class="nav-item nav-link">Careers</a>
+              
+                <a href="contact.html" class="nav-item nav-link">Contact</a>
+                <!-- <a href="login.html" class="nav-item nav-link"><i class="fa fa-user"></i></a> -->
+                <a href="#" class="nav-item nav-link">
+
+                <div id="google_translate_element">
+                </div>
+
+
+                </a>
+            </div>
+        </div>
+    </nav>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-primary py-5 mb-5 page-header">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 text-center">
+                    <h1 class="display-3 text-white animated slideInDown">Mathematics /Statistics Physics/Chemistry</h1>
+                    <nav aria-label="breadcrumb">
+                        <!-- <ol class="breadcrumb justify-content-center">
+                            <li class="breadcrumb-item"><a class="text-white" href="index.html">Home</a></li>
+                            <li class="breadcrumb-item text-white active" aria-current="page">Mathematics/Statistics/Physics/Chemistry</li>
+                        </ol> -->
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header End -->
+
+
+   
+
+
+    <div class="container-xxl py-5 category">
+        <div class="container">
+            <!-- <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                
+                <h1 class="mb-5">Below is the list of courses related to Mathematics/Statistics/Physics/Chemistry </h1>
+            </div> -->
+
+            <div class="row g-2">
+                <div class="col-12">
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                   <a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: white;"> Mathematics</a>
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <div style="display: flex; flex-wrap: wrap; justify-content: space-between;">
+                                        <ul style="width: 100%; max-width: 48%;  padding-left: 30px; min-width: 250px;">
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">5th std to 10th std Mathematics Coaching</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">11th std Mathematics Coaching</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">12th std Mathematics Coaching</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Engineering Mathematics Coaching</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Mathematica</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Maple</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Scilab</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">FreeMat</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Giac Xcas</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Maxima</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">NAG Numerical Library</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">SageMath</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Macaulay2</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">GNU PARI/GP</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Axiom</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">GeoGebra</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Cabri Geometry</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">CoCoA</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">GnuPlot</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">MATLAB/SIMULINK</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">GNU Octave  </a></li>
+                                        </ul>
+                                        <ul style="width: 100%; max-width: 38%; padding-right: 30px; min-width: 250px;">
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Cadabra</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Python SymPy</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">SpeQ Mathematics</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Python (NumPy)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Python (SciPy)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Python (Gurobi)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">R (IpSolve)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">R (ROI)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">SAS</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">CPLEX</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Stata</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Haskell</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">DML (Discrete Math Language)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Gambit Game Theory Explorer(GTE)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Python (NetworkX)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">GraphTea</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Tikz/PGF (LaTeX)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">GAP</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Magma</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">MuPAD-Combinat</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Combinatorial Object Server</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Combinatorica</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="row g-2">
+                <div class="col-12">
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                   <a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: white;">Physics</a> 
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <div style="display: flex; flex-wrap: wrap; justify-content: space-between;">
+                                        <ul style="width: 100%; max-width: 48%;  padding-left: 30px; min-width: 250px;">
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">7th std to 10th std Physics Coaching</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">11th std Physics Coaching</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">12th std Physics Coaching</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Engineering Physics Coaching</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">COMSOL Multiphysics</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">MATLAB/SIMULINK</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Mathematica</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Matplotlib</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Algodo</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">SimPhy</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">CP2K</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Elmer</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">ORIGIN</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Qiskit</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Cirq</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Quantum ESPRESSO</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Azure Quantum</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Gaussian</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Ansys</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">TAITherm</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Simcenter STAR-CCM+</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Thermo-Calc</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Python VPython</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Python (NumPy)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Python (SciPy)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Ansys HFSS</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Simulink T-MATS/a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">ProSim with ProPhyPlus module</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">KBC MultiFlash</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Ansys Fluent</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Sintef ThermoPack</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">KBC MultiFlash</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Ansys Fluent</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Sintef ThermoPack</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Ansys Maxwell</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">GNU Octave  </a></li>
+                                               
+                                        </ul>
+                                        <ul style="width: 100%; max-width: 38%; padding-right: 30px; min-width: 250px;">
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Remcom</a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">ElectroMagneticWorks (EMW) </a></li>
+                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Simcenter MAGNET</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Siemens PLM software</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">MadGraph</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">SARAH</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">MicrOmegas</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">SPheno</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">PAW (Physics Analysis Workstation)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">ROOT</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">artdaq</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">XSPEC</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">PIMMS</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">HEASoft</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">TOPcat</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">MESA</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">AMUSE</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">GADGET</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">RAMSES</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">FLASH</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Astropy</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Lightkurve</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Python emcee</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">celerite</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Atomistix ToolKit</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">VASP (Vienna Ab Initio Simulation Package)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">OpenMX</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Ansys Zemax OpticStudio</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Code V (Synopsys)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">LightTools (Synopsys)</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Optiwave OptiSystem</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Luceda Photonics Design Platform</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">VPIphotonics</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Cactus Framework/Einstein Toolkit</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Gamer Code</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Cadabra</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Thermo-Calc</a></li>
+                                            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">MATLAB with Thermolib Toolbox</a></li>
+
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                            
+
+                                <div class="row g-2">
+                                    <div class="col-12">
+                                        <div class="accordion" id="accordionExample">
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header">
+                                                    <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: white;">Chemistry</a>  
+                                                    </button>
+                                                </h2>
+                                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                                    <div class="accordion-body">
+                                                        <div style="display: flex; flex-wrap: wrap; justify-content: space-between;">
+                                                            <ul style="width: 100%; max-width: 48%;  padding-left: 30px; min-width: 250px;">
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">7th std to 10th std Chemistry Coaching</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">11th std Chemistry Coaching</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">12th std Chemistry Coaching</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Engineering Chemistry Coaching</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">ChemSketch</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">ChemDraw</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">BKChem</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">CrystalMaker</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Gaussian</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Avogadro</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">ChEMBL</a></li>
+                                                            </ul>
+                                                            <ul style="width: 100%; max-width: 38%; padding-right: 30px; min-width: 250px;">
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Aspen HYSS</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Chemaxon</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Open Babel</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">ChemDoodle</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Jmol</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">MATLAB/SIMULINK</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">ACD Labs (Advanced Chemistry Development Inc.)</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Advanced Simulation Library (ASL)</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">CHEMCAD</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Chemshelf</a></li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="row g-2">
+                                    <div class="col-12">
+                                        <div class="accordion" id="accordionExample">
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header">
+                                                    <button class="accordion-button" type="button" style="background-color: rgb(171, 74, 171);">
+                                                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: white;">Statistics</a>  
+                                                    </button>
+                                                </h2>
+                                                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                                    <div class="accordion-body">
+                                                        <div style="display: flex; flex-wrap: wrap; justify-content: space-between;">
+                                                            <ul style="width: 100%; max-width: 48%;  padding-left: 30px; min-width: 250px;">
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">SPSS</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">RSudio/R</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">MATLAB/SIMULINK</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">aGrUM</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">pyAgrum</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Python</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Minitab</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">JMP</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">GraphPad Prism</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">XLSTAT</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Tableau</a></li>
+                                                                
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">R</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Jamovi</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">GNU Octave</a></li>
+                                                                <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScmbsoOkQxlj6QxqTUXMJDh6vObubRS6Q1RFhlqpS8MuuE4PQ/viewform?usp=header" target="_blank" style="color: black;">Statgraphics</a></li>
+                                                            </ul>
+                                                            
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+</div>
+    </div>
+                           
+   <!-- Footer Start -->
+   <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <div class="row g-5">
+            <div class="col-lg-4 col-md-6">
+                <h4 class="text-white mb-3">Quick Links</h4>
+                <p><a class="text-light" href="about.html">About Us</a></p>
+                <p><a class="text-light" href="contact.html">Contact Us</a></p>
+              
+                <p><a class="text-light" href="https://docs.google.com/forms/d/e/1FAIpQLSen2Qg911DIpZJJrFpoKQUoHKI5ZfrsIWDwCbSjePpWGTxOqw/viewform?usp=header" target="_blank">Student Training </a></p>
+            </div>  
+            <div class="col-lg-4 col-md-6">
+                <h4 class="text-white mb-3">Contact</h4>
+                <!-- <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>201, (Second Floor), Tower-6, 
+                    Panchsheel Wellington, Crossings Republik,
+                    Ghaziabad-201016
+                    </p> -->
+                <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+919968487492</p>
+                <p class="mb-2"><i class="fa fa-envelope me-3"></i>indigo.trainings.services@gmail.com</p>
+                <div class="d-flex pt-2">
+                    <!-- <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a> -->
+                    <a class="btn btn-outline-light btn-social" href="https://www.linkedin.com/in/indigo-trainings-and-it-consultancy-services-475bb2213/"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+           <div class="col-lg-4 col-md-6">
+                    <!-- <h4 class="text-white mb-3">Subscribe to our Newsletter</h4> -->
+                    <p>Training is not just about filling gaps, it’s about creating possibilities</p>
+                    <div class="position-relative mx-auto" style="max-width: 400px;">
+                        <img src="img/logo.jpg" alt="" height="65px">
+                    </div>
+                </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="copyright">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a class="border-bottom" href="index.html">Indigo Trainings & IT Consultancy Services, All Rights Reserved.
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+<!-- Back to Top -->
+<a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+<!-- JavaScript Libraries -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lib/wow/wow.min.js"></script>
+<script src="lib/easing/easing.min.js"></script>
+<script src="lib/waypoints/waypoints.min.js"></script>
+<script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+<!-- Template Javascript -->
+<script src="js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.min.js"></script>
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<a href="https://api.whatsapp.com/send?phone=9968487492&text=Hello%2C%20I%20want%20to%20know%20more%20about%20trainings" class="whatsapp-float" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+</body>
+
+</html>
